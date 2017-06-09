@@ -1,7 +1,7 @@
 References: 
 
-http://msdn.microsoft.com/en-us/library/cc627491.aspx
-http://msdn.microsoft.com/en-us/library/cc645967.aspx 
+* http://msdn.microsoft.com/en-us/library/cc627491.aspx
+* http://msdn.microsoft.com/en-us/library/cc645967.aspx 
 
 Highlight the text in the textbox and right-click and select "Placeholder Properties…" 
 
