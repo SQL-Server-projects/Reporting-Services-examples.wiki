@@ -13,7 +13,7 @@ inscope("RowGroup1") and inscope("ColumnGroup1"), "detail"
 
 Example 2
 ```
-IIF(Inscope("matrix_Row_Contract")
+=IIF(Inscope("matrix_Row_Contract")
 AND Inscope("matrix_Row_Billable")=FALSE 
 AND Inscope("matrix_Row_Project")=FALSE  
 AND Inscope("matrix_Row_TMS_Time")=FALSE, 1, "")
