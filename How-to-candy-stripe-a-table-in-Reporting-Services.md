@@ -1,7 +1,9 @@
 Change the background color in the properties of the row to an expression.
 
 ```
-=iif(RunningValue(Fields!YourField.value,CountDistinct,Nothing) Mod 2, "Beige", "White")
+=IIF(RunningValue(Fields!YourField.value,CountDistinct,Nothing) Mod 2, "Beige", "White")
+=IIF(RowNumber(Nothing) Mod 2, "Beige", "White")
+
 ```
 
 or add the following custom code to the report
