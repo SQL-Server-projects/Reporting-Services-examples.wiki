@@ -14,7 +14,7 @@ Then enter the Active Directory group or an email address and check the new role
 
 You can then query the server for the permissions and show these in a report.
 
-```
+```sql
 ;WITH 
 catalog_type_description
 AS
