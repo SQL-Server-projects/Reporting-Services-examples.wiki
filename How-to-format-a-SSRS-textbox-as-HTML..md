@@ -11,13 +11,13 @@ Then select the option "HTML – Interpret HTML tags as styles"
 
  
 
-```
+```vb script
 ="Please forward any change request for this report to: <u> <font color='blue'> " & Parameters!ReportOwner.Value &"</u> </font> " 
 ```
  
 
 This code will replace the SearchFor field in the textbox. Nulls are not valid in Replace function. 
-```
+```vb script
 =IIF(Fields!SearchForStr.Value = " " 
 
 , Fields!Name.Value 
