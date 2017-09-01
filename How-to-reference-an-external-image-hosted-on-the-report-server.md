@@ -2,7 +2,7 @@
 2. Ensure “everyone” has browse access to the images folder, (or confirm that the user running the report has access to the images folder)
 3. In your report set the URL of your image with an expression like the following:
 
-```
+```vb script
 =IIf(Globals!ReportServerUrl is nothing, "http://localhost/ReportServer", Globals!ReportServerUrl) + "?%2fimages%2fimage.png"
 ```
 
