@@ -1,6 +1,6 @@
 Change the background color in the properties of the row to an expression.
 
-```
+```vb script
 =IIF(RunningValue(Fields!YourField.value,CountDistinct,Nothing) Mod 2, "Beige", "White")
 =IIF(RowNumber(Nothing) Mod 2, "Beige", "White")
 
@@ -8,7 +8,7 @@ Change the background color in the properties of the row to an expression.
 
 or add the following custom code to the report
 
-```
+```vb script
 Private Alt As Boolean
 
 Public Function CandyStripe(Optional ByVal NewRow As Boolean = False, Optional ByVal OddColor as String = "Beige", Optional ByVal EvenColor as String = "White") As String
