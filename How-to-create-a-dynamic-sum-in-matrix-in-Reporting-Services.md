@@ -1,5 +1,5 @@
 Example 1
-```
+```vb script
 =switch(
 inscope("RowGroup1") and inscope("ColumnGroup1"), "detail"
 ,InScope("RowGroup1") and InScope("ColumnGroup2"), "Row1Col2-subtot"
@@ -12,14 +12,14 @@ inscope("RowGroup1") and inscope("ColumnGroup1"), "detail"
 ```
 
 Example 2
-```
+```vb script
 =IIF(Inscope("matrix_Row_Contract")
 AND Inscope("matrix_Row_Billable")=FALSE 
 AND Inscope("matrix_Row_Project")=FALSE  
 AND Inscope("matrix_Row_TMS_Time")=FALSE, 1, "")
 ```
 Example 3
-```
+```vb script
 =IIF(Inscope("matrix_Row_Contract") 
 AND Inscope("matrix_Row_Billable") 
 AND Inscope("matrix_Row_Project")=FALSE 
