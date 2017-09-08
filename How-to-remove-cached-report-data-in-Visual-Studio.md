@@ -1,6 +1,5 @@
-### Instructions
-#### Go to Tools > External Tools...
-Add a new tool with the following settings:
+### Go to Tools > External Tools...
+#### Add a new tool with the following settings:
   - [ ] Title: ```Clear Report Data Cache```
   - [ ] Command: ```"%WinDir%\System32\cmd.exe"```
   - [ ] Arguments: ```/C DEL /S /Q "$(SolutionDir)\*.rdl.data"```
