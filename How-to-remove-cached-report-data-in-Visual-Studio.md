@@ -4,7 +4,6 @@
   - [ ] Command: ```"%WinDir%\System32\cmd.exe"```
   - [ ] Arguments: ```/C DEL /S /Q "$(SolutionDir)\*.rdl.data"```
   - [ ] Check options: ```Use Output window & Close on exit```
-<br>
 
 <div style='float: center'>
   <img style='width: 600px' src="https://github.com/aduguid/SqlServerReportingServices/blob/master/Images/Wiki/visualstudioexternaltools.png"></img>
