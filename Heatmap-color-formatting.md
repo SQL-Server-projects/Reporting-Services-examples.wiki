@@ -1,3 +1,4 @@
+To use a color gradations on a heatmap report use the following code in the Report 
 
 ```vb.net
 Public Function HeatMapColorGradate( _
@@ -25,6 +26,8 @@ Dim heatMapColor As String = "#" & iColor1.ToString("X2") & iColor2.ToString("X2
 
 End Function
 ```
+To use a specific colors on a heatmap report use the following code in the Report 
+
 ```vb.net
 Public Function HeatMapColor(ByVal percent As Double) As String
 '------------------------------------------------------------------------------------------------
