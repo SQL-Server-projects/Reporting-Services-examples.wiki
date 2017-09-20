@@ -37,15 +37,15 @@ Public Function HeatMapColor(ByVal percent As Double) As String
 
     Select Case percent
         Case Is = 0
-            HeatMapColor = "Gainsboro"
+            Return "Gainsboro"
         Case 0 To 24
-            HeatMapColor = "LightBlue"
+            Return "LightBlue"
         Case 25 To 49
-            HeatMapColor = "Khaki"
+            Return "Khaki"
         Case 50 To 74
-            HeatMapColor = "Tan"
+            Return "Tan"
         Case 75 To 100
-            HeatMapColor = "LightCoral"
+            Return "LightCoral"
     End Select
 
 End Function
