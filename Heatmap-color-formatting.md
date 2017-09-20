@@ -1,5 +1,5 @@
 
-```visualbasic
+```vbscript
 Public Function HeatMapColorGradate( _
   ByVal Value As Double _
 , ByVal MaxPositive As Double _
@@ -25,7 +25,7 @@ Dim heatMapColor As String = "#" & iColor1.ToString("X2") & iColor2.ToString("X2
 
 End Function
 ```
-```visualbasic
+```vbscript
 Public Function HeatMapColor(ByVal percent As Double) As String
 '------------------------------------------------------------------------------------------------
 ' Purpose:  To assign specific colors for a heatmap report
