@@ -1,1 +1,1 @@
-</kbd><kbd><img align="left" src="https://github.com/SQL-Server-projects/Reporting-Services-examples/blob/master/Images/SSRS1.png" height="100px" ></kbd> &nbsp;  <kbd><img align="left" src="https://github.com/SQL-Server-projects/Reporting-Services-examples/blob/master/Images/PBIRS2.png" height="100px" >
+<img src="https://github.com/SQL-Server-projects/Reporting-Services-examples/blob/master/Images/Wiki/wiki.png" >
