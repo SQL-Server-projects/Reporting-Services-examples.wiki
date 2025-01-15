@@ -1,1 +1,1 @@
-Welcome to the SqlServerReportingServicesExamples wiki!
+Welcome to the Microsoft Report Server (SSRS & PBIRS) Wiki!
