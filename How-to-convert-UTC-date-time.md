@@ -1,0 +1,1 @@
+    [CreationDateLocal] = DATEADD(MINUTE, DATEDIFF(MINUTE, GETUTCDATE(), GETDATE()), cs.[CreationDate])  -- convert UTC to local time
