@@ -2,6 +2,10 @@
 to use Null as a parameter [Parameter Name]:IsNull=True
 ```
 
+```
+="javascript:void(window.open('" + Fields!URL_Report.Value + "','_blank'))"
+```
+
 |Name                | Description                                                                                   | 
 |:-------------------|:----------------------------------------------------------------------------------------------|
 |rs:Format| Rendering modes you can pass are HTML3.2, HTML4.0, MHTML, IMAGE, EXCEL, WORD, CSV, PDF, XML, defaults to HTML4.0 |
